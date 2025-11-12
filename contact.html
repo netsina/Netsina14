@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Netsanet Endale</title>
+    <link rel="stylesheet" href="contact.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <h1>Netsanet Endale</h1>
+
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="skill.html">Skills</a></li>
+          <li><a href="project.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <div class="container">
+      <h2>Contact Me</h2>
+      <p>
+        <strong>Phone:</strong> <a href="tel:+251984948457">+251984948457</a>
+      </p>
+      <p>
+        <strong>Email:</strong>
+        <a href="mailto:netsanetendale768@gmail.com"
+          >netsanetendale768@gmail.com</a
+        >
+      </p>
+      <p>
+        <strong>Telegram:</strong>
+        <a href="#" id="telegramLink">@netsi145</a>
+      </p>
+      <p>
+        <strong>GitHub:</strong>
+        <a href="#" id="githubLink">netsina</a>
+      </p>
+    </div>
+
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2025 Netsanet Endale. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <script>
+      // Go Back Button
+      document.getElementById("goBackBtn").addEventListener("click", () => {
+        window.history.back();
+      });
+
+      // Telegram Click
+      document.getElementById("telegramLink").addEventListener("click", () => {
+        window.open("https://t.me/netsi145", "_blank");
+      });
+
+      // GitHub Click
+      document.getElementById("githubLink").addEventListener("click", () => {
+        window.open("https://github.com/netsina", "_blank");
+      });
+    </script>
+  </body>
+</html>
